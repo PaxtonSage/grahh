@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://d250uudkhapmx"]
+
+[ext_resource type="Script" uid="uid://dpthplnr5jyx" path="res://KompLib/Scripts/component.gd" id="1_2nyk7"]
+
+[node name="component" type="Node" unique_id=1058379135]
+script = ExtResource("1_2nyk7")

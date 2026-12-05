@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bh2r78il1oy5y"]
+
+[ext_resource type="Script" uid="uid://bw1a82tpa1xj3" path="res://KompLib/Scripts/entity.gd" id="1_5h8hg"]
+
+[node name="enktitty3" type="Node" unique_id=1359811372]
+script = ExtResource("1_5h8hg")

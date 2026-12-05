@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://bahgg8q5skr4t"]
+
+[ext_resource type="Script" uid="uid://dyhjr6xfcy3ma" path="res://Scripts/entities/ePlayer.gd" id="1_yff4r"]
+[ext_resource type="PackedScene" uid="uid://bpe6b3uctjibw" path="res://Scenes/components/cMaterial.tscn" id="2_wxar1"]
+[ext_resource type="PackedScene" uid="uid://buw3yhv7bsemy" path="res://Scenes/components/cCamera.tscn" id="3_wjwwm"]
+[ext_resource type="PackedScene" uid="uid://dmgmi0o0a8r4v" path="res://Scenes/components/cLife.tscn" id="4_jdr2w"]
+[ext_resource type="PackedScene" uid="uid://b30i0sk2xhj2c" path="res://Scenes/components/cMovement.tscn" id="5_jdvam"]
+[ext_resource type="PackedScene" uid="uid://diktfegkdot3a" path="res://Scenes/components/cPlayer.tscn" id="6_t0u72"]
+
+[node name="ePlayer" type="Node" unique_id=1750210715]
+script = ExtResource("1_yff4r")
+
+[node name="cMaterial" parent="." unique_id=943567778 instance=ExtResource("2_wxar1")]
+
+[node name="cCamera" parent="." unique_id=1034068339 instance=ExtResource("3_wjwwm")]
+locked = true
+spring = 10.0
+
+[node name="Camera2D" parent="cCamera" index="0" unique_id=1143406439]
+zoom = Vector2(2, 2)
+
+[node name="cLife" parent="." unique_id=1606515241 instance=ExtResource("4_jdr2w")]
+
+[node name="cMovement" parent="." unique_id=1016744917 instance=ExtResource("5_jdvam")]
+friction = Vector2(0.9, 0.9)
+accelerationSpeed = 20.0
+
+[node name="cPlayer" parent="." unique_id=1751591767 instance=ExtResource("6_t0u72")]
+
+[editable path="cCamera"]
+[editable path="cMovement"]

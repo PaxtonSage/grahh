@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bfxi0pxxga0y3"]
+
+[ext_resource type="Script" uid="uid://co6s0g3wfhgev" path="res://Scripts/systems/sPlayer.gd" id="1_k32up"]
+
+[node name="sPlayer" type="Node" unique_id=621184380]
+script = ExtResource("1_k32up")

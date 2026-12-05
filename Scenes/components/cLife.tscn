@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dmgmi0o0a8r4v"]
+
+[ext_resource type="Script" uid="uid://cnipdfxc1j0lx" path="res://Scripts/components/cLife.gd" id="1_bkce2"]
+
+[node name="cLife" type="Node" unique_id=1606515241]
+script = ExtResource("1_bkce2")

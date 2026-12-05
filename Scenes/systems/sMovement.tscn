@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://d3tk1b0ssx7f2"]
+
+[ext_resource type="Script" uid="uid://k3jd56tea2ac" path="res://Scripts/systems/sMovement.gd" id="1_3nja4"]
+
+[node name="sMovement" type="Node" unique_id=820779460]
+script = ExtResource("1_3nja4")
+partner = "cMovement"

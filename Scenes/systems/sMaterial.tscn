@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://n4rlnvwe1vdd"]
+
+[ext_resource type="Script" uid="uid://b7uucidkdvwlb" path="res://Scripts/systems/sMaterial.gd" id="1_cdm5d"]
+
+[node name="sMaterial" type="Node" unique_id=1379417198]
+script = ExtResource("1_cdm5d")
+partner = "cMaterial"
