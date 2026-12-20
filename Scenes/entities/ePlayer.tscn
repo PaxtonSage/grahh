@@ -3,9 +3,11 @@
 [ext_resource type="Script" uid="uid://dyhjr6xfcy3ma" path="res://Scripts/entities/ePlayer.gd" id="1_yff4r"]
 [ext_resource type="PackedScene" uid="uid://bpe6b3uctjibw" path="res://Scenes/components/cMaterial.tscn" id="2_wxar1"]
 [ext_resource type="PackedScene" uid="uid://buw3yhv7bsemy" path="res://Scenes/components/cCamera.tscn" id="3_wjwwm"]
-[ext_resource type="PackedScene" uid="uid://dmgmi0o0a8r4v" path="res://Scenes/components/cLife.tscn" id="4_jdr2w"]
-[ext_resource type="PackedScene" uid="uid://b30i0sk2xhj2c" path="res://Scenes/components/cMovement.tscn" id="5_jdvam"]
 [ext_resource type="PackedScene" uid="uid://diktfegkdot3a" path="res://Scenes/components/cPlayer.tscn" id="6_t0u72"]
+[ext_resource type="PackedScene" uid="uid://bkc1ycmgw4lft" path="res://Scenes/components/cRigidBody.tscn" id="7_jdr2w"]
+[ext_resource type="PackedScene" uid="uid://co0mb7vs8m54u" path="res://Scenes/components/cOption.tscn" id="7_wjwwm"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wjwwm"]
 
 [node name="ePlayer" type="Node" unique_id=1750210715]
 script = ExtResource("1_yff4r")
@@ -19,13 +21,15 @@ spring = 10.0
 [node name="Camera2D" parent="cCamera" index="0" unique_id=1143406439]
 zoom = Vector2(2, 2)
 
-[node name="cLife" parent="." unique_id=1606515241 instance=ExtResource("4_jdr2w")]
-
-[node name="cMovement" parent="." unique_id=1016744917 instance=ExtResource("5_jdvam")]
-friction = Vector2(0.9, 0.9)
-accelerationSpeed = 20.0
-
 [node name="cPlayer" parent="." unique_id=1751591767 instance=ExtResource("6_t0u72")]
 
+[node name="cOption" parent="." unique_id=149549415 instance=ExtResource("7_wjwwm")]
+
+[node name="cRigidbody" parent="." unique_id=1321994772 instance=ExtResource("7_jdr2w")]
+accelerationSpeed = 10.0
+
+[node name="CollisionShape2D" parent="cRigidbody/RigidBody2D" parent_id_path=PackedInt32Array(1321994772, 105604033) index="0" unique_id=1327605374]
+shape = SubResource("CircleShape2D_wjwwm")
+
 [editable path="cCamera"]
-[editable path="cMovement"]
+[editable path="cRigidbody"]

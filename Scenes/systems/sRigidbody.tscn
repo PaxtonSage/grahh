@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dd3l5mv88qppr"]
+
+[ext_resource type="Script" uid="uid://yj0yhl3xesxh" path="res://Scripts/systems/sRigidbody.gd" id="1_4c0cf"]
+
+[node name="sMotion" type="Node" unique_id=53083756]
+script = ExtResource("1_4c0cf")

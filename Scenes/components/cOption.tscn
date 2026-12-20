@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://co0mb7vs8m54u"]
+
+[ext_resource type="Script" uid="uid://b8agygjuyyfo" path="res://Scripts/components/cOption.gd" id="1_6v6ws"]
+[ext_resource type="Theme" uid="uid://cfxyitc575o4" path="res://KompLib/misc/Kotheme.tres" id="2_28rwl"]
+
+[node name="cOption" type="Node" unique_id=149549415]
+script = ExtResource("1_6v6ws")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1481156510]
+
+[node name="main" type="VBoxContainer" parent="CanvasLayer" unique_id=38049922]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -143.5
+offset_top = -62.0
+offset_right = 143.5
+offset_bottom = 62.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme = ExtResource("2_28rwl")
+
+[node name="TabContainer" type="TabContainer" parent="CanvasLayer/main" unique_id=1106653102]
+layout_mode = 2
+tab_alignment = 1
+tab_sizing = 2
+current_tab = 0
+clip_tabs = false
+
+[node name="options" type="TabContainer" parent="CanvasLayer/main/TabContainer" unique_id=680259104]
+layout_mode = 2
+current_tab = 0
+metadata/_tab_index = 0
+
+[node name="general" type="VBoxContainer" parent="CanvasLayer/main/TabContainer/options" unique_id=2107493791]
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="fullscreen" type="CheckBox" parent="CanvasLayer/main/TabContainer/options/general" unique_id=1795724740]
+layout_mode = 2
+text = "fullscreen"
+
+[node name="borderless" type="CheckBox" parent="CanvasLayer/main/TabContainer/options/general" unique_id=2087956219]
+layout_mode = 2
+text = "borderless"
+
+[node name="graphic" type="VBoxContainer" parent="CanvasLayer/main/TabContainer/options" unique_id=656210005]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="good" type="CheckBox" parent="CanvasLayer/main/TabContainer/options/graphic" unique_id=956204752]
+layout_mode = 2
+text = "good graphics"
+
+[node name="sound" type="VBoxContainer" parent="CanvasLayer/main/TabContainer/options" unique_id=1548235880]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 2
+
+[node name="volume" type="HSlider" parent="CanvasLayer/main/TabContainer/options/sound" unique_id=151479000]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/main/TabContainer/options/sound/volume" unique_id=74951920]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 21.0
+text = "volume"
+
+[node name="control" type="VBoxContainer" parent="CanvasLayer/main/TabContainer/options" unique_id=615911461]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 3
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="CanvasLayer/main" unique_id=1517565199]
+layout_mode = 2
+accessibility_region = true
+stretch_mode = 3
+
+[connection signal="gui_input" from="CanvasLayer/main/TabContainer/options/general/borderless" to="." method="_on_borderless_gui_input"]

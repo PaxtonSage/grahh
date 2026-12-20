@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://d3tk1b0ssx7f2"]
+
+[ext_resource type="Script" uid="uid://k3jd56tea2ac" path="res://Scripts/systems/sCharacter.gd" id="1_0mb3s"]
+
+[node name="sController" type="Node" unique_id=820779460]
+script = ExtResource("1_0mb3s")
+target = null

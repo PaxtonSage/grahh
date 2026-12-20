@@ -1,0 +1,6 @@
+[gd_resource type="Theme" format=3 uid="uid://cfxyitc575o4"]
+
+[ext_resource type="FontFile" uid="uid://djlpjol6w0w3y" path="res://KompLib/misc/Armata-Regular.ttf" id="1_mtaaj"]
+
+[resource]
+default_font = ExtResource("1_mtaaj")

@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bkc1ycmgw4lft"]
+
+[ext_resource type="Script" uid="uid://ykhhxci4hj0l" path="res://Scripts/components/cRigidbody.gd" id="1_ih5fi"]
+
+[node name="cRigidbody" type="Node" unique_id=1321994772]
+script = ExtResource("1_ih5fi")
+
+[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=105604033]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=1327605374]
