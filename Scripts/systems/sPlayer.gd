@@ -19,8 +19,8 @@ func update(e:entity, c:cPlayer):
 		c.inputDirection2.y = int(Input.is_action_pressed("down2")) - int(Input.is_action_pressed("up2"))
 		
 		if e.hasComponent("cCharacter"):
-			var b = e.getComponent("cCharacter")
-			if Input.is_action_just_pressed("jump"):
+			var b:cCharacter = e.getComponent("cCharacter")
+			if Input.is_action_just_pressed("jump") and b.body.is_on_floor():
 				b.body.velocity.y = 0
 				b.acceleration += (Vector2.UP*5 + c.inputDirection).normalized() * b.jumpForce
 				
@@ -28,9 +28,10 @@ func update(e:entity, c:cPlayer):
 			
 		elif e.hasComponent("cRigidbody"):
 			var b:cRigidbody = e.getComponent("cRigidbody")
-			if Input.is_action_just_pressed("jump"):
-				#b.body.set_axis_velocity(Vector2(0, 1))
-				b.body.apply_central_impulse(Vector2.UP * b.jumpForce)
+			if Input.is_action_just_pressed("jump") and b.body.get_colliding_bodies():
+				b.canJump = false
+				b.body.set_axis_velocity(Vector2(0, 1))
+				b.body.apply_central_impulse((Vector2.UP*3 + c.inputDirection).normalized() * b.jumpForce)
 				
-			b.body.apply_central_force(c.inputDirection.normalized() * b.accelerationSpeed)
+			b.body.apply_central_force(Vector2(c.inputDirection.x, 0).normalized() * b.accelerationSpeed)
 	pass

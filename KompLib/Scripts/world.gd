@@ -30,3 +30,11 @@ func removeEntity(e:entity):
 	entities.erase(e)
 	remove_child(e)
 	e.queue_free()
+	
+func listEntities():
+	entities = get_children().filter(isEntity)
+
+func isEntity(n:Node):
+	if n is entity:
+		return true
+	return false

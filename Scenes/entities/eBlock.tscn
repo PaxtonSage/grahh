@@ -2,8 +2,23 @@
 
 [ext_resource type="Script" uid="uid://bxgqvcj6b33wr" path="res://Scripts/entities/eBlock.gd" id="1_k47a0"]
 [ext_resource type="PackedScene" uid="uid://bpe6b3uctjibw" path="res://Scenes/components/cMaterial.tscn" id="2_1k5kr"]
+[ext_resource type="PackedScene" uid="uid://bkc1ycmgw4lft" path="res://Scenes/components/cRigidBody.tscn" id="3_me0rd"]
+[ext_resource type="PhysicsMaterial" uid="uid://dwr8ssd7rk4lx" path="res://KompLib/misc/block.tres" id="4_et4ag"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
 
 [node name="eBlock" type="Node" unique_id=1904737615]
 script = ExtResource("1_k47a0")
 
 [node name="cMaterial" parent="." unique_id=943567778 instance=ExtResource("2_1k5kr")]
+
+[node name="cRigidbody" parent="." unique_id=1321994772 instance=ExtResource("3_me0rd")]
+
+[node name="RigidBody2D" parent="cRigidbody" index="0" unique_id=105604033]
+physics_material_override = ExtResource("4_et4ag")
+freeze = true
+
+[node name="CollisionShape2D" parent="cRigidbody/RigidBody2D" index="0" unique_id=1327605374]
+shape = SubResource("RectangleShape2D_0xm2m")
+
+[editable path="cRigidbody"]

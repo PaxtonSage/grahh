@@ -1,24 +1,29 @@
 [gd_scene format=3 uid="uid://betea8mmknp5c"]
 
 [ext_resource type="Script" uid="uid://dwgya7xej8q61" path="res://main.gd" id="1_ig7tw"]
-[ext_resource type="PackedScene" uid="uid://d0qy8m7rf184v" path="res://brock.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://bwc07xaux8ovn" path="res://Scenes/entities/eBlock.tscn" id="2_0xm2m"]
 
 [node name="main" type="Node" unique_id=735815589]
 script = ExtResource("1_ig7tw")
 
-[node name="brock" parent="." unique_id=42389245 instance=ExtResource("2_0xm2m")]
-position = Vector2(-21, 30)
+[node name="eBlock" parent="." unique_id=1904737615 instance=ExtResource("2_0xm2m")]
 
-[node name="brock5" parent="." unique_id=618323368 instance=ExtResource("2_0xm2m")]
-position = Vector2(-303, -15)
-scale = Vector2(0.9577275, 12.719998)
+[node name="RigidBody2D" parent="eBlock/cRigidbody" parent_id_path=PackedInt32Array(1904737615, 1321994772) index="0" unique_id=105604033]
+position = Vector2(250, -17.000008)
 
-[node name="brock2" parent="." unique_id=233265277 instance=ExtResource("2_0xm2m")]
-position = Vector2(48, 57)
+[node name="CollisionShape2D" parent="eBlock/cRigidbody/RigidBody2D" index="0" unique_id=1327605374]
+position = Vector2(-57, -52.999992)
+scale = Vector2(1, 10.639999)
 
-[node name="brock3" parent="." unique_id=1862595002 instance=ExtResource("2_0xm2m")]
-position = Vector2(43, -37)
+[node name="eBlock2" parent="." unique_id=1686524424 instance=ExtResource("2_0xm2m")]
 
-[node name="brock4" parent="." unique_id=1802175868 instance=ExtResource("2_0xm2m")]
-position = Vector2(0, 100)
-scale = Vector2(28.951418, 1)
+[node name="RigidBody2D" parent="eBlock2/cRigidbody" parent_id_path=PackedInt32Array(1686524424, 1321994772) index="0" unique_id=105604033]
+position = Vector2(-22.000015, 16)
+
+[node name="CollisionShape2D" parent="eBlock2/cRigidbody/RigidBody2D" index="0" unique_id=1327605374]
+scale = Vector2(18.759998, 1)
+
+[editable path="eBlock"]
+[editable path="eBlock/cRigidbody"]
+[editable path="eBlock2"]
+[editable path="eBlock2/cRigidbody"]

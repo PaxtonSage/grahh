@@ -22,11 +22,14 @@ zoom = Vector2(2, 2)
 [node name="cPlayer" parent="." unique_id=1751591767 instance=ExtResource("6_t0u72")]
 
 [node name="cRigidbody" parent="." unique_id=1321994772 instance=ExtResource("7_jdr2w")]
-accelerationSpeed = 300.0
-jumpForce = 100.0
+friction = Vector2(1, 1)
+accelerationSpeed = 250.0
+jumpForce = 120.0
 
 [node name="RigidBody2D" parent="cRigidbody" index="0" unique_id=105604033]
 lock_rotation = true
+contact_monitor = true
+max_contacts_reported = 8
 
 [node name="CollisionShape2D" parent="cRigidbody/RigidBody2D" index="0" unique_id=1327605374]
 shape = SubResource("CircleShape2D_wjwwm")

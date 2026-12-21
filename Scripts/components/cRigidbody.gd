@@ -5,6 +5,7 @@ class_name cRigidbody extends component
 @export var acceleration:Vector2
 @export var accelerationSpeed:float
 @export var jumpForce:float
+@export var canJump:bool
 enum moveStates {IDLE, RUNNING, JUMPING, FALLING}
 @export var moveState:moveStates
 

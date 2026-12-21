@@ -29,7 +29,7 @@ func _ready() -> void:  # kinda need to add systems through "addSystem()" becaus
 	addEntity(ebox.instantiate())
 	addEntity(ebox.instantiate())
 	addEntity(ebox.instantiate())
-
+	
 func _physics_process(_delta: float) -> void:
 	update()
 	

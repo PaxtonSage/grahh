@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://bkc1ycmgw4lft" path="res://Scenes/components/cRigidBody.tscn" id="1_3rq8p"]
 [ext_resource type="Script" uid="uid://17rurbqwwfiv" path="res://Scripts/entities/eBox.gd" id="1_r4vih"]
 [ext_resource type="PackedScene" uid="uid://bpe6b3uctjibw" path="res://Scenes/components/cMaterial.tscn" id="2_r4vih"]
+[ext_resource type="PhysicsMaterial" uid="uid://dwr8ssd7rk4lx" path="res://KompLib/misc/block.tres" id="4_7je6u"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
 
@@ -13,8 +14,13 @@ script = ExtResource("1_r4vih")
 
 [node name="cRigidbody" parent="." unique_id=1321994772 instance=ExtResource("1_3rq8p")]
 
-[node name="CollisionShape2D" parent="cRigidbody/RigidBody2D" parent_id_path=PackedInt32Array(1321994772, 105604033) index="0" unique_id=1327605374]
+[node name="RigidBody2D" parent="cRigidbody" index="0" unique_id=105604033]
+physics_material_override = ExtResource("4_7je6u")
+
+[node name="CollisionShape2D" parent="cRigidbody/RigidBody2D" index="0" unique_id=1327605374]
 shape = SubResource("RectangleShape2D_0xm2m")
+
+[connection signal="body_entered" from="cRigidbody/RigidBody2D" to="cRigidbody" method="_on_rigid_body_2d_body_entered"]
 
 [editable path="cMaterial"]
 [editable path="cRigidbody"]
