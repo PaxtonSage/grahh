@@ -5,7 +5,6 @@
 [ext_resource type="PackedScene" uid="uid://buw3yhv7bsemy" path="res://Scenes/components/cCamera.tscn" id="3_wjwwm"]
 [ext_resource type="PackedScene" uid="uid://diktfegkdot3a" path="res://Scenes/components/cPlayer.tscn" id="6_t0u72"]
 [ext_resource type="PackedScene" uid="uid://bkc1ycmgw4lft" path="res://Scenes/components/cRigidBody.tscn" id="7_jdr2w"]
-[ext_resource type="PackedScene" uid="uid://co0mb7vs8m54u" path="res://Scenes/components/cOption.tscn" id="7_wjwwm"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_wjwwm"]
 
@@ -21,8 +20,6 @@ spring = 10.0
 zoom = Vector2(2, 2)
 
 [node name="cPlayer" parent="." unique_id=1751591767 instance=ExtResource("6_t0u72")]
-
-[node name="cOption" parent="." unique_id=149549415 instance=ExtResource("7_wjwwm")]
 
 [node name="cRigidbody" parent="." unique_id=1321994772 instance=ExtResource("7_jdr2w")]
 accelerationSpeed = 300.0

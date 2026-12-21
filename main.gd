@@ -8,6 +8,7 @@ var option = Globals.r_sOption.instantiate()
 var rigidbody = Globals.r_sRigidbody.instantiate()
 
 const eplayer = Globals.r_ePlayer
+var ui = Globals.r_eUI.instantiate() #only needs one
 const ebox = Globals.r_eBox
 
 const ccamera = Globals.r_cCamera
@@ -21,7 +22,8 @@ func _ready() -> void:  # kinda need to add systems through "addSystem()" becaus
 	addSystem(camera)
 	addSystem(option)
 	addSystem(rigidbody)
-
+	
+	addEntity(ui)
 	addEntity(eplayer.instantiate())
 	addEntity(ebox.instantiate())
 	addEntity(ebox.instantiate())

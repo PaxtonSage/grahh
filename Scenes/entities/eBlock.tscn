@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bwc07xaux8ovn"]
+
+[ext_resource type="Script" uid="uid://bxgqvcj6b33wr" path="res://Scripts/entities/eBlock.gd" id="1_k47a0"]
+[ext_resource type="PackedScene" uid="uid://bpe6b3uctjibw" path="res://Scenes/components/cMaterial.tscn" id="2_1k5kr"]
+
+[node name="eBlock" type="Node" unique_id=1904737615]
+script = ExtResource("1_k47a0")
+
+[node name="cMaterial" parent="." unique_id=943567778 instance=ExtResource("2_1k5kr")]

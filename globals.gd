@@ -15,6 +15,7 @@ const r_sRigidbody = preload("res://Scenes/systems/sRigidbody.tscn")
 
 const r_ePlayer = preload("res://Scenes/entities/ePlayer.tscn")
 const r_eBox = preload("res://Scenes/entities/eBox.tscn")
+const r_eUI = preload("res://Scenes/entities/eUI.tscn")
 
 #var grav = Vector2(0, 10)
 var grav = ProjectSettings.get_setting("physics/2d/default_gravity") * ProjectSettings.get_setting("physics/2d/default_gravity_vector")
