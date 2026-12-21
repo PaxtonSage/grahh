@@ -9,6 +9,10 @@ script = ExtResource("1_ig7tw")
 [node name="brock" parent="." unique_id=42389245 instance=ExtResource("2_0xm2m")]
 position = Vector2(-21, 30)
 
+[node name="brock5" parent="." unique_id=618323368 instance=ExtResource("2_0xm2m")]
+position = Vector2(-303, -15)
+scale = Vector2(0.9577275, 12.719998)
+
 [node name="brock2" parent="." unique_id=233265277 instance=ExtResource("2_0xm2m")]
 position = Vector2(48, 57)
 

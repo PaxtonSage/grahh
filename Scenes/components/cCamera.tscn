@@ -4,5 +4,6 @@
 
 [node name="cCamera" type="Node" unique_id=1034068339]
 script = ExtResource("1_n6ij5")
+locked = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1143406439]

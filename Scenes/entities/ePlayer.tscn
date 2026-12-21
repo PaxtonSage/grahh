@@ -15,7 +15,6 @@ script = ExtResource("1_yff4r")
 [node name="cMaterial" parent="." unique_id=943567778 instance=ExtResource("2_wxar1")]
 
 [node name="cCamera" parent="." unique_id=1034068339 instance=ExtResource("3_wjwwm")]
-locked = true
 spring = 10.0
 
 [node name="Camera2D" parent="cCamera" index="0" unique_id=1143406439]
@@ -26,9 +25,13 @@ zoom = Vector2(2, 2)
 [node name="cOption" parent="." unique_id=149549415 instance=ExtResource("7_wjwwm")]
 
 [node name="cRigidbody" parent="." unique_id=1321994772 instance=ExtResource("7_jdr2w")]
-accelerationSpeed = 10.0
+accelerationSpeed = 300.0
+jumpForce = 100.0
 
-[node name="CollisionShape2D" parent="cRigidbody/RigidBody2D" parent_id_path=PackedInt32Array(1321994772, 105604033) index="0" unique_id=1327605374]
+[node name="RigidBody2D" parent="cRigidbody" index="0" unique_id=105604033]
+lock_rotation = true
+
+[node name="CollisionShape2D" parent="cRigidbody/RigidBody2D" index="0" unique_id=1327605374]
 shape = SubResource("CircleShape2D_wjwwm")
 
 [editable path="cCamera"]

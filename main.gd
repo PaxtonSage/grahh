@@ -1,23 +1,27 @@
 extends world
 
-var controller = Globals.r_sCharacter.instantiate()
+var character = Globals.r_sCharacter.instantiate()
 var material = Globals.r_sMaterial.instantiate()
 var player = Globals.r_sPlayer.instantiate()
 var camera = Globals.r_sCamera.instantiate()
 var option = Globals.r_sOption.instantiate()
-var motion = Globals.r_sRigidbody.instantiate()
+var rigidbody = Globals.r_sRigidbody.instantiate()
 
 const eplayer = Globals.r_ePlayer
 const ebox = Globals.r_eBox
 
+const ccamera = Globals.r_cCamera
+const cplayer = Globals.r_cPlayer
+
 func _ready() -> void:  # kinda need to add systems through "addSystem()" because it adds them to the list which gets looped
-	addSystem(controller)  
+	
+	addSystem(character)  
 	addSystem(material)
 	addSystem(player)
 	addSystem(camera)
 	addSystem(option)
-	addSystem(motion)
-	
+	addSystem(rigidbody)
+
 	addEntity(eplayer.instantiate())
 	addEntity(ebox.instantiate())
 	addEntity(ebox.instantiate())

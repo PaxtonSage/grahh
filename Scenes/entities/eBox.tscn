@@ -4,20 +4,17 @@
 [ext_resource type="Script" uid="uid://17rurbqwwfiv" path="res://Scripts/entities/eBox.gd" id="1_r4vih"]
 [ext_resource type="PackedScene" uid="uid://bpe6b3uctjibw" path="res://Scenes/components/cMaterial.tscn" id="2_r4vih"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_7je6u"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
 
 [node name="eBox" type="Node" unique_id=570792868]
 script = ExtResource("1_r4vih")
 
-[node name="cRigidbody" parent="." unique_id=1321994772 instance=ExtResource("1_3rq8p")]
-
-[node name="RigidBody2D" parent="cRigidbody" index="0" unique_id=105604033]
-gravity_scale = 0.0
-
-[node name="CollisionShape2D" parent="cRigidbody/RigidBody2D" index="0" unique_id=1327605374]
-shape = SubResource("RectangleShape2D_7je6u")
-
 [node name="cMaterial" parent="." unique_id=943567778 instance=ExtResource("2_r4vih")]
 
-[editable path="cRigidbody"]
+[node name="cRigidbody" parent="." unique_id=1321994772 instance=ExtResource("1_3rq8p")]
+
+[node name="CollisionShape2D" parent="cRigidbody/RigidBody2D" parent_id_path=PackedInt32Array(1321994772, 105604033) index="0" unique_id=1327605374]
+shape = SubResource("RectangleShape2D_0xm2m")
+
 [editable path="cMaterial"]
+[editable path="cRigidbody"]
