@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://bpe6b3uctjibw" path="res://Scenes/components/cMaterial.tscn" id="2_wxar1"]
 [ext_resource type="PackedScene" uid="uid://buw3yhv7bsemy" path="res://Scenes/components/cCamera.tscn" id="3_wjwwm"]
 [ext_resource type="PackedScene" uid="uid://diktfegkdot3a" path="res://Scenes/components/cPlayer.tscn" id="6_t0u72"]
+[ext_resource type="PhysicsMaterial" uid="uid://dmtr4nugs7bpg" path="res://KompLib/misc/player.tres" id="6_wxar1"]
 [ext_resource type="PackedScene" uid="uid://bkc1ycmgw4lft" path="res://Scenes/components/cRigidBody.tscn" id="7_jdr2w"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_wjwwm"]
@@ -27,6 +28,7 @@ accelerationSpeed = 250.0
 jumpForce = 120.0
 
 [node name="RigidBody2D" parent="cRigidbody" index="0" unique_id=105604033]
+physics_material_override = ExtResource("6_wxar1")
 lock_rotation = true
 contact_monitor = true
 max_contacts_reported = 8

@@ -3,7 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://bkc1ycmgw4lft" path="res://Scenes/components/cRigidBody.tscn" id="1_3rq8p"]
 [ext_resource type="Script" uid="uid://17rurbqwwfiv" path="res://Scripts/entities/eBox.gd" id="1_r4vih"]
 [ext_resource type="PackedScene" uid="uid://bpe6b3uctjibw" path="res://Scenes/components/cMaterial.tscn" id="2_r4vih"]
-[ext_resource type="PhysicsMaterial" uid="uid://dwr8ssd7rk4lx" path="res://KompLib/misc/block.tres" id="4_7je6u"]
+[ext_resource type="PhysicsMaterial" uid="uid://5csqepxfkc2b" path="res://KompLib/misc/box.tres" id="4_7je6u"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
 

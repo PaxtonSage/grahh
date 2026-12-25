@@ -13,6 +13,10 @@ func addSystem(s:system): # almost useless, but modular (?)
 		add_child(s)
 	else:
 		print("ALREADY SYSTEM HERE BUDDY.. or other error?")
+		
+func initSystems():
+	for c in get_children().filter(isSystem):
+		systems.append(c)
 
 func removeSystem(s:system): # I have no clue why you would do this
 	if s in systems:
@@ -37,4 +41,9 @@ func listEntities():
 func isEntity(n:Node):
 	if n is entity:
 		return true
-	return false
+	else: return false
+
+func isSystem(n:Node):
+	if n is system:
+		return true
+	else: return false

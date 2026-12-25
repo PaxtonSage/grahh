@@ -2,17 +2,24 @@
 
 [ext_resource type="Script" uid="uid://dwgya7xej8q61" path="res://main.gd" id="1_ig7tw"]
 [ext_resource type="PackedScene" uid="uid://bwc07xaux8ovn" path="res://Scenes/entities/eBlock.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://c7cqcm2d4m8ha" path="res://Scenes/systems/sCamera.tscn" id="2_5vw27"]
+[ext_resource type="PackedScene" uid="uid://d3tk1b0ssx7f2" path="res://Scenes/systems/sCharacter.tscn" id="4_kek77"]
+[ext_resource type="PackedScene" uid="uid://n4rlnvwe1vdd" path="res://Scenes/systems/sMaterial.tscn" id="5_4c57u"]
+[ext_resource type="PackedScene" uid="uid://y3h8ldukr2nv" path="res://Scenes/systems/sOption.tscn" id="6_efxa6"]
+[ext_resource type="PackedScene" uid="uid://bfxi0pxxga0y3" path="res://Scenes/systems/sPlayer.tscn" id="7_dg77c"]
+[ext_resource type="PackedScene" uid="uid://dd3l5mv88qppr" path="res://Scenes/systems/sRigidbody.tscn" id="8_ycdy4"]
 
 [node name="main" type="Node" unique_id=735815589]
 script = ExtResource("1_ig7tw")
 
+[node name="sCamera" parent="." unique_id=1429600283 instance=ExtResource("2_5vw27")]
+
 [node name="eBlock" parent="." unique_id=1904737615 instance=ExtResource("2_0xm2m")]
 
 [node name="RigidBody2D" parent="eBlock/cRigidbody" parent_id_path=PackedInt32Array(1904737615, 1321994772) index="0" unique_id=105604033]
-position = Vector2(250, -17.000008)
+position = Vector2(178, -80)
 
 [node name="CollisionShape2D" parent="eBlock/cRigidbody/RigidBody2D" index="0" unique_id=1327605374]
-position = Vector2(-57, -52.999992)
 scale = Vector2(1, 10.639999)
 
 [node name="eBlock2" parent="." unique_id=1686524424 instance=ExtResource("2_0xm2m")]
@@ -22,6 +29,16 @@ position = Vector2(-22.000015, 16)
 
 [node name="CollisionShape2D" parent="eBlock2/cRigidbody/RigidBody2D" index="0" unique_id=1327605374]
 scale = Vector2(18.759998, 1)
+
+[node name="sController" parent="." unique_id=820779460 instance=ExtResource("4_kek77")]
+
+[node name="sMaterial" parent="." unique_id=1379417198 instance=ExtResource("5_4c57u")]
+
+[node name="sOption" parent="." unique_id=597567324 instance=ExtResource("6_efxa6")]
+
+[node name="sPlayer" parent="." unique_id=621184380 instance=ExtResource("7_dg77c")]
+
+[node name="sMotion" parent="." unique_id=53083756 instance=ExtResource("8_ycdy4")]
 
 [editable path="eBlock"]
 [editable path="eBlock/cRigidbody"]
