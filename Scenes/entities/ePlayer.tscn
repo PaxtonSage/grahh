@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://2nrfrqhpanj0" path="res://Scenes/components/cShader.tscn" id="6_wjwwm"]
 [ext_resource type="PhysicsMaterial" uid="uid://dmtr4nugs7bpg" path="res://KompLib/misc/player.tres" id="6_wxar1"]
 [ext_resource type="PackedScene" uid="uid://bkc1ycmgw4lft" path="res://Scenes/components/cRigidBody.tscn" id="7_jdr2w"]
+[ext_resource type="Shader" uid="uid://c4dxabqf5n8hn" path="res://KompLib/misc/playa.gdshader" id="7_wjwwm"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_wjwwm"]
 
@@ -35,6 +36,7 @@ max_contacts_reported = 8
 shape = SubResource("CircleShape2D_wjwwm")
 
 [node name="cShader" parent="." unique_id=830939929 instance=ExtResource("6_wjwwm")]
+shader = ExtResource("7_wjwwm")
 
 [editable path="cCamera"]
 [editable path="cRigidbody"]
