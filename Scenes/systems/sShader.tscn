@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://baqcwy5ra3lnf"]
+
+[ext_resource type="Script" uid="uid://vmt66gn60trn" path="res://Scripts/systems/sShader.gd" id="1_mcthf"]
+
+[node name="sShader" type="Node" unique_id=2130777025]
+script = ExtResource("1_mcthf")

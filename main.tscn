@@ -4,7 +4,6 @@
 [ext_resource type="PackedScene" uid="uid://bwc07xaux8ovn" path="res://Scenes/entities/eBlock.tscn" id="2_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://c7cqcm2d4m8ha" path="res://Scenes/systems/sCamera.tscn" id="2_5vw27"]
 [ext_resource type="PackedScene" uid="uid://d3tk1b0ssx7f2" path="res://Scenes/systems/sCharacter.tscn" id="4_kek77"]
-[ext_resource type="PackedScene" uid="uid://n4rlnvwe1vdd" path="res://Scenes/systems/sMaterial.tscn" id="5_4c57u"]
 [ext_resource type="PackedScene" uid="uid://y3h8ldukr2nv" path="res://Scenes/systems/sOption.tscn" id="6_efxa6"]
 [ext_resource type="PackedScene" uid="uid://bfxi0pxxga0y3" path="res://Scenes/systems/sPlayer.tscn" id="7_dg77c"]
 [ext_resource type="PackedScene" uid="uid://dd3l5mv88qppr" path="res://Scenes/systems/sRigidbody.tscn" id="8_ycdy4"]
@@ -31,8 +30,6 @@ position = Vector2(-22.000015, 16)
 scale = Vector2(18.759998, 1)
 
 [node name="sController" parent="." unique_id=820779460 instance=ExtResource("4_kek77")]
-
-[node name="sMaterial" parent="." unique_id=1379417198 instance=ExtResource("5_4c57u")]
 
 [node name="sOption" parent="." unique_id=597567324 instance=ExtResource("6_efxa6")]
 

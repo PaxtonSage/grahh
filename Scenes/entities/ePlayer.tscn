@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://bahgg8q5skr4t"]
 
 [ext_resource type="Script" uid="uid://dyhjr6xfcy3ma" path="res://Scripts/entities/ePlayer.gd" id="1_yff4r"]
-[ext_resource type="PackedScene" uid="uid://bpe6b3uctjibw" path="res://Scenes/components/cMaterial.tscn" id="2_wxar1"]
 [ext_resource type="PackedScene" uid="uid://buw3yhv7bsemy" path="res://Scenes/components/cCamera.tscn" id="3_wjwwm"]
 [ext_resource type="PackedScene" uid="uid://diktfegkdot3a" path="res://Scenes/components/cPlayer.tscn" id="6_t0u72"]
+[ext_resource type="PackedScene" uid="uid://2nrfrqhpanj0" path="res://Scenes/components/cShader.tscn" id="6_wjwwm"]
 [ext_resource type="PhysicsMaterial" uid="uid://dmtr4nugs7bpg" path="res://KompLib/misc/player.tres" id="6_wxar1"]
 [ext_resource type="PackedScene" uid="uid://bkc1ycmgw4lft" path="res://Scenes/components/cRigidBody.tscn" id="7_jdr2w"]
 
@@ -11,8 +11,6 @@
 
 [node name="ePlayer" type="Node" unique_id=1750210715]
 script = ExtResource("1_yff4r")
-
-[node name="cMaterial" parent="." unique_id=943567778 instance=ExtResource("2_wxar1")]
 
 [node name="cCamera" parent="." unique_id=1034068339 instance=ExtResource("3_wjwwm")]
 spring = 10.0
@@ -36,5 +34,8 @@ max_contacts_reported = 8
 [node name="CollisionShape2D" parent="cRigidbody/RigidBody2D" index="0" unique_id=1327605374]
 shape = SubResource("CircleShape2D_wjwwm")
 
+[node name="cShader" parent="." unique_id=830939929 instance=ExtResource("6_wjwwm")]
+
 [editable path="cCamera"]
 [editable path="cRigidbody"]
+[editable path="cShader"]

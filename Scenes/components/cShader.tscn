@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://2nrfrqhpanj0"]
+
+[ext_resource type="Script" uid="uid://cw1toqh046uky" path="res://Scripts/components/cShader.gd" id="1_yu2f7"]
+
+[node name="cShader" type="Node" unique_id=830939929]
+script = ExtResource("1_yu2f7")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=116061527]
